@@ -1,32 +1,16 @@
-# machine-learning
+# Applied machine learning
 
-Welcome to my Machine Learning repository! This project is a collection of practical implementations, experiments, and case studies that demonstrate my skills in data analysis, machine learning, and model deployment.
+My machine learning work focuses on understanding the data behind a prediction, building classification models and evaluating their usefulness in a practical setting.
 
-This repository showcases end-to-end machine learning workflows, including:
+## Selected project
 
-- Data cleaning and preprocessing
-- Exploratory data analysis (EDA)
-- Feature engineering
-- Model building and evaluation
-- Visualization and insights
+[Bank marketing: term deposit subscription prediction](Bank-Marketing/)
 
-Project lists: 
-- Bank Marketing
-  (More projects will be added over time.)
+- [Exploratory data analysis](Bank-Marketing/client_subscription_EDA.ipynb): customer profiles and campaign behaviour.
+- [Predictive modelling](Bank-Marketing/Client_subscription_ml_prediction.ipynb): classification of customer subscription outcomes.
 
-## Repository Structure
+## Tools
 
-```
-Machine_Learning/
-│
-├── Bank-marketing/               
-└── README.md
-```
+Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn and Jupyter.
 
-Languages: Python
-- Libraries:
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib, Plotly, Seaborn
-  
-Tools: Jupyter Notebook, Git
+For SQL pipelines, dashboards and additional predictive analytics, see my [data analytics portfolio](https://github.com/ElihleN/data_analysis). My [quantum computing work](https://github.com/ElihleN/quantum_miscellaneous) covers circuit exercises and annealing simulation.
